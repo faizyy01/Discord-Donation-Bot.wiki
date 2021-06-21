@@ -59,7 +59,7 @@ They should look like this:
 
 # Setting up IMAP settings
 
-Username is your email.
+User is your email.
 
 For password please refer to this.
 <ul>
@@ -72,6 +72,13 @@ For password please refer to this.
     </ul>
 
 IMAP url for gmail is `imap.gmail.com`
+
+Example:
+```
+"user":"test@gmail.com",
+"password":"vaadsgagcqlgzsox",
+"imap_url":"imap.gmail.com"
+```
 
 # Rest of the settings
 
