@@ -30,6 +30,7 @@ https://discordpy.readthedocs.io/en/latest/intents.html#privileged-intents
 # Setting up Email (IMPORTANT!)
 
 
+#Rest of the settings
 **These settings can be configured from discord itself using the commands below.**
 
 ```
