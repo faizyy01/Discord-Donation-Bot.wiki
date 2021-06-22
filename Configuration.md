@@ -61,7 +61,7 @@ They should look like this:
 
 User is your email.
 
-For password please refer to this.
+For password please refer to this. (For GMAIL)
 <ul>
       <li>Use an App Password: If you use 2-Step Verification, try signing in with an <a href="https://support.google.com/accounts/answer/185833">App Password</a>.
         <ul>
